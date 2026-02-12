@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import { useState, useMemo } from 'react';
 import { Container, CssBaseline, ThemeProvider, createTheme, Box, Typography } from '@mui/material';
 import { FilterBuilder } from './components/FilterBuilder';
 import { DataTable } from './components/DataTable';
