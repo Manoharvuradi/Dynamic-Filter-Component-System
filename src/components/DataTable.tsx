@@ -93,13 +93,13 @@ export const DataTable: React.FC<DataTableProps> = ({ data }) => {
   };
 
   // Format date
-  const formatDate = (dateString: string): string => {
-    return new Date(dateString).toLocaleDateString('en-US', {
-      year: 'numeric',
-      month: 'short',
-      day: 'numeric'
-    });
-  };
+  // const formatDate = (dateString: string): string => {
+  //   return new Date(dateString).toLocaleDateString('en-US', {
+  //     year: 'numeric',
+  //     month: 'short',
+  //     day: 'numeric'
+  //   });
+  // };
 
   // Empty state
   if (data.length === 0) {
@@ -198,7 +198,7 @@ export const DataTable: React.FC<DataTableProps> = ({ data }) => {
           </TableRow>
         </TableHead>
         <TableBody>
-          {sortedData.map((employee, index) => (
+          {sortedData.map((employee) => (
             <TableRow
               key={employee.id}
               sx={{
