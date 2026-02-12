@@ -1,4 +1,4 @@
-import { Employee } from '../types';
+import { Employee, FieldDefinition } from '../types';
 
 export const employeeData: Employee[] = [
   {
@@ -829,7 +829,7 @@ export const employeeData: Employee[] = [
 ];
 
 // Field definitions for filtering
-export const fieldDefinitions = [
+export const fieldDefinitions: FieldDefinition[] = [
   { 
     key: 'name', 
     label: 'Name', 
